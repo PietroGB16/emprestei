@@ -40,8 +40,8 @@ Projeto da disciplina de Desenvolvimento Mobile (IFRJ — Campus Niterói), feit
 | --- | --- | --- |
 | <img src="docs/screenshots/login.jpg" width="220" /> | <img src="docs/screenshots/lista.jpg" width="220" /> | <img src="docs/screenshots/formulario.jpg" width="220" /> |
 
-| Detalhes | Perfil | Câmera |
-| --- | --- | --- |
+| Detalhes | Perfil |
+| --- | --- |
 | <img src="docs/screenshots/detalhes.jpg" width="220" /> | <img src="docs/screenshots/perfil.jpg" width="220" /> | <img src="docs/screenshots/camera.jpg" width="220" /> |
 
 ## Como rodar o projeto
